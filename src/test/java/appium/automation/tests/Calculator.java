@@ -1,4 +1,4 @@
-package com.automation;
+package appium.automation.tests;
 
 
 import java.awt.Dimension;
@@ -70,9 +70,7 @@ public class Calculator {
 		//Select the view option 
 		driver.findElement(AppiumBy.androidUIAutomator("UiSelector().text(\"views\")")).click();
 
-		//test case flow
-		one.click();
-
+	
 		//radio 
 		WebElement dinnerRadioBtn = driver.findElement(AppiumBy.accessibilityId("button"));
 		dinnerRadioBtn.click();
@@ -115,7 +113,13 @@ public class Calculator {
 		WebElement textArea1 =driver.findElement(By.id(""));
 		textArea1.sendKeys(clipboardText);
 
-
+         
+		//get text method
+		
+		String value=driver.findElement(By.id(" ")).getText();
+		System.out.println(value);
+		
+		
 		//Swipe
 
 		org.openqa.selenium.Dimension dimention = driver.manage().window().getSize();

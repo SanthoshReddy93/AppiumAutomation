@@ -1,4 +1,4 @@
-package com.automation;
+package appium.automation.tests;
 
 import java.net.MalformedURLException;
 import java.net.URL;
